@@ -27,6 +27,7 @@ between releases.
 
 ### Changed
 
+- BogMem builds on BogDB 2.3.2: `BogDB.Core`, `BogDB.Extensions.FTS` and `BogDB.Extensions.Vector` move from 1.4.0/1.3.0 to 2.3.2. Stores written by BogDB 1.x open under 2.x; vector index files are rebuilt from table rows on first open.
 - Upgraded `BogDB.Core` to 1.4.0 for repaired graph merge behavior and the
   accompanying storage and query fixes.
 - Removed the standalone parity harness from the product dependency graph while
