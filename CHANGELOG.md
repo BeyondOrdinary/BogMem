@@ -9,6 +9,14 @@ between releases.
 
 ## [Unreleased]
 
+## [0.1.0-preview.4] - 2026-12-11
+
+### Changed
+
+- BogMem builds on BogDB 2.3.2: `BogDB.Core`, `BogDB.Extensions.FTS` and `BogDB.Extensions.Vector` move from 1.4.0/1.3.0 to 2.3.2. Stores written by BogDB 1.x open under 2.x; vector index files are rebuilt from table rows on first open.
+
+## [0.1.0-preview.3] - 2026-07-24
+
 ### Added
 
 - Weighted temporal graph memory with durable evidence, neighborhood and
@@ -27,7 +35,6 @@ between releases.
 
 ### Changed
 
-- BogMem builds on BogDB 2.3.2: `BogDB.Core`, `BogDB.Extensions.FTS` and `BogDB.Extensions.Vector` move from 1.4.0/1.3.0 to 2.3.2. Stores written by BogDB 1.x open under 2.x; vector index files are rebuilt from table rows on first open.
 - Upgraded `BogDB.Core` to 1.4.0 for repaired graph merge behavior and the
   accompanying storage and query fixes.
 - Removed the standalone parity harness from the product dependency graph while
@@ -67,6 +74,8 @@ between releases.
   attribution.
 - Apache-2.0 licensing and initial release automation.
 
-[Unreleased]: https://github.com/BeyondOrdinary/BogMem/compare/v0.1.0-preview.2...HEAD
+[Unreleased]: https://github.com/BeyondOrdinary/BogMem/compare/v0.1.0-preview.4...HEAD
+[0.1.0-preview.4]: https://github.com/BeyondOrdinary/BogMem/compare/v0.1.0-preview.3...v0.1.0-preview.4
+[0.1.0-preview.3]: https://github.com/BeyondOrdinary/BogMem/compare/v0.1.0-preview.2...v0.1.0-preview.3
 [0.1.0-preview.2]: https://github.com/BeyondOrdinary/BogMem/compare/v0.1.0-preview.1...v0.1.0-preview.2
 [0.1.0-preview.1]: https://github.com/BeyondOrdinary/BogMem/releases/tag/v0.1.0-preview.1
