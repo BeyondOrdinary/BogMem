@@ -1,0 +1,15 @@
+{
+  "schema": "zimru.mbse.repository-topology.v1",
+  "modules": [
+    {
+      "module_id": "core",
+      "title": "BogMem Core",
+      "paths": [
+        "src/**"
+      ],
+      "exclude_paths": ["docs","eng","golden","samples","testdata","tests"],
+      "depends_on": []
+    }
+  ],
+  "history_views": []
+}
